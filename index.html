@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Limitless Evolution – Virtual Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-background">
+    <div class="bg-globe"></div>
+    <div class="bg-orbits">
+      <span class="orbit orbit-1"></span>
+      <span class="orbit orbit-2"></span>
+      <span class="orbit orbit-3"></span>
+    </div>
+    <canvas id="particles"></canvas>
+    <div class="bg-vignette"></div>
+  </div>
+
+  <!-- Contact selector -->
+  <div class="contact-selector">
+    <h3>Connect with our team</h3>
+    <div class="contact-tiles" id="contactTiles"></div>
+  </div>
+
+  <!-- More Contacts Modal -->
+  <div class="modal" id="moreContactsModal">
+    <div class="modal-content">
+      <span class="modal-close" id="modalClose">&times;</span>
+      <h3>All Team Members</h3>
+      <div class="modal-contacts" id="modalContacts"></div>
+    </div>
+  </div>
+
+  <!-- Main card container -->
+  <div class="scene">
+    <div class="card-shell" id="cardShell">
+      <div class="card" id="card">
+        <div class="face front" id="frontFace"></div>
+        <div class="face back" id="backFace"></div>
+      </div>
+      <div class="shine"></div>
+      <div class="glow-ring"></div>
+    </div>
+    <div class="tap-note">TAP THE CARD TO STOP OR RESUME THE FLIP</div>
+  </div>
+
+  <!-- CTA Button -->
+  <a class="button" href="" id="ctaButton" target="_blank" rel="noopener noreferrer">
+    Visit Website
+  </a>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

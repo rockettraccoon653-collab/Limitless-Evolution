@@ -1,0 +1,55 @@
+const employees = [
+  {
+    name: "Tyson Dupuis",
+    title: "President"
+  },
+  {
+    name: "Eric Lange",
+    title: "Chief Operating Officer"
+  },
+  {
+    name: "James Deskin",
+    title: "Sales Manager"
+  },
+  {
+    name: "Lauren Rossi",
+    title: "Executive Assistant"
+  },
+  {
+    name: "Brad Yocum",
+    title: "Sales Associate"
+  },
+  {
+    name: "Shain Scheltgen",
+    title: "Sales Associate"
+  },
+  {
+    name: "Danny Gee",
+    title: "Sales Associate"
+  },
+  {
+    name: "Kestin James",
+    title: "Sales Associate"
+  },
+  {
+    name: "Vic Scalise",
+    title: "Sales Associate"
+  }
+const employees = [
+  {
+    name: "Tyson Dupuis",
+    title: "President",
+    priority: true
+  },
+  {
+    name: "Eric Lange",
+    title: "Chief Operating Officer",
+    priority: true
+  },
+  {
+    name: "James Deskin",
+    title: "Sales Manager",
+    priority: true
+  },
+  ...
+];
